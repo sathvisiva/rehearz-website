@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="bubble-grad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <!-- Speech bubble shape -->
+  <path d="M8 8C8 5.79 9.79 4 12 4H36C38.21 4 40 5.79 40 8V28C40 30.21 38.21 32 36 32H20L12 40V32H12C9.79 32 8 30.21 8 28V8Z" fill="url(#bubble-grad)"/>
+  <!-- Play triangle -->
+  <path d="M20 12V26L32 19L20 12Z" fill="white" fill-opacity="0.95"/>
+</svg>
